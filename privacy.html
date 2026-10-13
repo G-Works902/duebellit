@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duebell IT Privacy Policy / プライバシーポリシー</title>
+<style>
+  /* Duebell Fleet の privacy.html と同じ構成。色はアプリの画面（生成り・墨・朱）に揃える */
+  :root { --ink:#2B2A26; --accent:#B8432F; --line:#CFC8B8; --soft:#6B665C; --paper:#F4F1EA; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI","Meiryo","Yu Gothic UI",system-ui,sans-serif;
+    color: var(--ink); line-height: 1.75; margin: 0;
+    background: var(--paper);
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 22px 64px; }
+  header { border-bottom: 3px solid var(--ink); padding-bottom: 14px; margin-bottom: 8px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h1 .brand { font-family: "Bahnschrift","Segoe UI",sans-serif; letter-spacing: 1px; }
+  .meta { color: var(--soft); font-size: .9rem; }
+  .summary { background:#FBF9F4; border:1px solid var(--line); border-left:5px solid var(--accent);
+             border-radius:6px; padding:12px 16px; margin:16px 0; font-weight:600; }
+  h2 { color: var(--accent); font-size: 1.25rem; margin: 40px 0 6px; }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; border-left: 4px solid var(--accent); padding-left: 8px; }
+  p, li { font-size: .98rem; }
+  code { background:#ECE7DC; padding:1px 6px; border-radius:4px; font-family:Consolas,monospace; font-size:.9em; word-break: break-all; }
+  hr { border:none; border-top:1px solid var(--line); margin:36px 0; }
+  .lang-divider { text-align:center; color:var(--soft); font-size:.85rem; letter-spacing:2px; margin:8px 0; }
+  footer { margin-top: 40px; color: var(--soft); font-size:.85rem; text-align:center; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1><span class="brand">Duebell IT</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
+    <div class="meta">最終更新日 / Last updated: 2026-10-08 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+  </header>
+
+  <!-- ================= 日本語 ================= -->
+  <h2>日本語</h2>
+
+  <h3>はじめに</h3>
+  <p>Duebell IT（以下「本アプリ」）は、PC・モニター・スマホ・プリンター・ネットワーク機器とソフトウェアライセンスの台帳（貸与・期限・処分とデータ消去の記録）を管理する Windows 向けデスクトップアプリです。本ポリシーは、本アプリが利用者の情報をどのように取り扱うかを説明します。</p>
+  <div class="summary">本アプリは個人情報を一切収集・送信・共有しません。入力したデータはすべて利用者のデバイス（または利用者が指定したフォルダ）内にのみ保存されます。</div>
+
+  <h3>1. 収集する情報</h3>
+  <ul>
+    <li>本アプリは利用者の個人情報を収集しません。</li>
+    <li>利用者が入力した次のデータは、利用者のデバイス内のデータベースファイル（既定は「ドキュメント」フォルダの <code>DuebellIT\duebell_assets.db</code>。Duebell Asset と共通のファイル。利用者が社内の共有フォルダなど別の場所を指定した場合はその場所）に保存されます。
+      <ul>
+        <li>機器の情報（管理番号、名称、種類、メーカー・型番、シリアル番号、ホスト名、OS、CPU・メモリ・ストレージ、MAC アドレス、設置場所、部署、取得日・取得価額、購入先、状態、備考）</li>
+        <li>使用者の情報（氏名、部署、社員番号、在籍の有無）と貸与・返却の履歴</li>
+        <li>ソフトウェアの情報（製品、エディション、形態、保有数、キーのメモ）と割当の履歴。<b>ライセンスキー・パスワード・回復キーは保存しません</b></li>
+        <li>期限と更新の履歴、OS のサポート終了日の一覧、棚卸・処分・データ消去の記録、ラベル印刷の記録、設定</li>
+        <li>自動・手動のバックアップ（データベースと同じ場所の <code>backup</code> フォルダ）</li>
+      </ul>
+    </li>
+    <li>次回起動時に同じ状態で開く目的で、次の設定が本アプリの設定ファイル（<code>duebell_assets.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます：同意した免責事項の版、データベースの場所、表示言語、一覧の列幅、バックアップの複製先。</li>
+    <li><b>PC 情報の収集スクリプト</b>（利用者が各 PC で実行するもの）は、その PC のホスト名・メーカー・型番・シリアル番号・OS・CPU・メモリ・ストレージ・MAC アドレス・接続中のモニター・サインイン中のユーザー名を読み取り、利用者が指定したフォルダに CSV ファイルとして書き出すだけです。送信・常駐・スケジュール登録は行いません。本アプリはそのフォルダの CSV を利用者の操作で読み込みます。</li>
+    <li>共有フォルダで使う場合、同時編集を防ぐためのロックファイルに、編集中の PC 名・Windows のユーザー名・時刻が書かれます。これは同じフォルダを使う利用者の画面に「編集中の人」として表示するためだけに使われます。</li>
+    <li>これらのファイルが外部へ送信されることはなく、開発者がアクセスすることもできません。</li>
+    <li>使用者の氏名・社員番号、収集したサインイン中のユーザー名は、利用者（事業者）が従業員について扱う個人情報です。その管理（アクセスできる人の範囲、保存場所、保存期間など）は利用者の責任で行ってください。</li>
+  </ul>
+
+  <h3>2. 利用目的</h3>
+  <p>上記のデータは、本アプリの機能（台帳と貸与の管理、期限とライセンスの判定、収集データの突き合わせ、ラベル・記録の出力、表示・設定の復元、共有フォルダでの排他制御）を提供する目的にのみ使用します。それ以外の目的では使用しません。</p>
+
+  <h3>3. ネットワーク・オンラインサービス</h3>
+  <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。</p>
+  <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。本アプリが開発者に情報を送ることはありません。</p>
+
+  <h3>4. 第三者への提供</h3>
+  <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
+
+  <h3>5. 書き出し機能について</h3>
+  <p>CSV・印刷用 HTML への書き出しは、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ）です。本アプリが外部へ送信することはありません。</p>
+
+  <h3>6. データの保存期間と削除</h3>
+  <p>データは、利用者が削除するまで保存されます。本アプリをアンインストールしても、業務データを失わないようデータベースとバックアップ（「ドキュメント」の <code>DuebellIT</code> フォルダ）は残ります。設定ファイルはアンインストール時に削除されます。完全に消去するには、「ドキュメント」の <code>DuebellIT</code> フォルダ（および利用者が指定した保存場所）を削除してください。</p>
+
+  <h3>7. セキュリティ</h3>
+  <p>データは利用者のデバイスまたは利用者が指定したフォルダにのみ保存されるため、その安全性は利用者のデバイス・ネットワークのセキュリティ対策に依存します。</p>
+
+  <h3>8. 子どものプライバシー</h3>
+  <p>本アプリは、子どもを含むいかなる利用者からも情報を収集しません。</p>
+
+  <h3>9. 本ポリシーの変更</h3>
+  <p>本ポリシーは必要に応じて改定することがあります。最新版はこのページに掲載します。</p>
+
+  <h3>10. お問い合わせ</h3>
+  <p>本ポリシーや本アプリに関するお問い合わせ先：<a href="mailto:G.Works.902@gmail.com">G.Works.902@gmail.com</a></p>
+
+  <hr>
+  <div class="lang-divider">— ENGLISH —</div>
+
+  <!-- ================= English ================= -->
+  <h2>English</h2>
+
+  <h3>Introduction</h3>
+  <p>Duebell IT ("the App") is a Windows desktop application that keeps a ledger of PCs, monitors, phones, printers, network devices and software licences: who has what, what runs out when, and what was done on disposal. This policy explains how the App handles your information.</p>
+  <div class="summary">The App does not collect, transmit, or share any personal data. Everything you enter is stored only on your device (or in a folder you choose).</div>
+
+  <h3>1. Information we collect</h3>
+  <ul>
+    <li>The App does not collect any personal information.</li>
+    <li>The data you enter is stored in a database file on your device (by default <code>DuebellIT\duebell_assets.db</code> in your Documents folder, the same file Duebell Asset uses, or another location you choose, such as a shared folder on your company network):
+      <ul>
+        <li>Device information (asset number, name, kind, maker and model, serial number, host name, OS, CPU, memory, storage, MAC address, location, department, acquisition date and cost, vendor, status, notes)</li>
+        <li>People (name, department, employee number, whether they left) and the lending history</li>
+        <li>Software (product, edition, licence type, licences held, a key hint) and allocations. <b>Licence keys, passwords and recovery keys are never stored.</b></li>
+        <li>Due dates and their history, the OS end-of-support list, stocktakes, disposals, data wipe records, label printing, settings</li>
+        <li>Automatic and manual backups (a <code>backup</code> folder next to the database)</li>
+      </ul>
+    </li>
+    <li>To open the App the way you left it, the following settings are stored in the App's settings file (<code>duebell_equip.ini</code>; in the Microsoft Store version, in the App's own storage): the version of the disclaimer you agreed to, the database location, the display language, column widths and the second backup folder.</li>
+    <li>The <b>PC collection script</b>, which you run on each PC, reads that PC's host name, maker, model, serial number, OS, CPU, memory, storage, MAC addresses, connected monitors and the signed-in user name, and writes them as a CSV file into a folder you choose. It sends nothing, installs nothing and schedules nothing. The App reads those files when you import them.</li>
+    <li>When the database is in a shared folder, a lock file records the editing PC's name, the Windows user name and the time, to prevent simultaneous editing. It is used only to show other users of the same folder who is editing.</li>
+    <li>These files never leave your device, and the developer cannot access them.</li>
+    <li>Names and employee numbers of people, and collected sign-in names, are personal data of your employees that you handle as the employer. You are responsible for managing them (who can access them, where and how long they are kept).</li>
+  </ul>
+
+  <h3>2. How we use information</h3>
+  <p>The data is used only to provide the App's functionality (managing and judging due dates, keeping and exporting records, restoring the display and settings, and locking a shared database). It is not used for any other purpose.</p>
+
+  <h3>3. Network and online services</h3>
+  <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts.</p>
+  <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies to that. The App itself never sends information to the developer.</p>
+
+  <h3>4. Sharing with third parties</h3>
+  <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
+
+  <h3>5. Export features</h3>
+  <p>Export to CSV and printable HTML runs only when you ask for it, and writes to the location you choose (printable HTML goes to the temporary folder). The App never transmits anything.</p>
+
+  <h3>6. Retention and deletion</h3>
+  <p>Data is kept until you delete it. Uninstalling the App leaves the database and backups (the <code>DuebellIT</code> folder in Documents) in place so that business data is not lost; the settings file is removed with the App. To remove everything, delete the <code>DuebellIT</code> folder in Documents (and any other location you chose for the database).</p>
+
+  <h3>7. Security</h3>
+  <p>Data is stored only on your device or in a folder you choose, so its security depends on the security measures of your device and network.</p>
+
+  <h3>8. Children's privacy</h3>
+  <p>The App does not collect information from anyone, including children.</p>
+
+  <h3>9. Changes to this policy</h3>
+  <p>This policy may be updated as needed. The latest version is always published on this page.</p>
+
+  <h3>10. Contact</h3>
+  <p>Questions about this policy or the App: <a href="mailto:G.Works.902@gmail.com">G.Works.902@gmail.com</a></p>
+
+  <footer>&copy; 2026 G-Works &nbsp;&middot;&nbsp; Duebell IT</footer>
+</div>
+</body>
+</html>
