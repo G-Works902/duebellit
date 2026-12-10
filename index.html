@@ -35,7 +35,7 @@
 
   <header>
     <h1><span class="brand">Duebell IT</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-10-08 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-12-09 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -58,7 +58,7 @@
       </ul>
     </li>
     <li>次回起動時に同じ状態で開く目的で、次の設定が本アプリの設定ファイル（<code>duebell_assets.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます：同意した免責事項の版、データベースの場所、表示言語、一覧の列幅、バックアップの複製先。</li>
-    <li><b>PC 情報の収集スクリプト</b>（利用者が各 PC で実行するもの）は、その PC のホスト名・メーカー・型番・シリアル番号・OS・CPU・メモリ・ストレージ・MAC アドレス・接続中のモニター・サインイン中のユーザー名を読み取り、利用者が指定したフォルダに CSV ファイルとして書き出すだけです。送信・常駐・スケジュール登録は行いません。本アプリはそのフォルダの CSV を利用者の操作で読み込みます。</li>
+    <li><b>PC 情報の収集スクリプト</b>（利用者が各 PC で実行するもの）は、その PC のホスト名・メーカー・型番・シリアル番号・OS・CPU・メモリ・ストレージ・MAC アドレス・接続中のモニター・サインイン中のユーザー名と、システムドライブの BitLocker の状態（オン・オフなどの状態だけ。回復キーは読みません）・ウイルス対策の名前と状態・最後に入った更新プログラムの日付・インストール済みのソフトの名前と版と発行元（利用者が収集しない設定にできます）を読み取り、利用者が指定したフォルダに CSV ファイルとして書き出すだけです。送信・常駐・スケジュール登録は行いません。本アプリはそのフォルダの CSV を利用者の操作で読み込み、保護の状態とソフトの一覧を機器ごとの収集の記録としてデータベースに保存します。</li>
     <li>共有フォルダで使う場合、同時編集を防ぐためのロックファイルに、編集中の PC 名・Windows のユーザー名・時刻が書かれます。これは同じフォルダを使う利用者の画面に「編集中の人」として表示するためだけに使われます。</li>
     <li>これらのファイルが外部へ送信されることはなく、開発者がアクセスすることもできません。</li>
     <li>使用者の氏名・社員番号、収集したサインイン中のユーザー名は、利用者（事業者）が従業員について扱う個人情報です。その管理（アクセスできる人の範囲、保存場所、保存期間など）は利用者の責任で行ってください。</li>
@@ -70,12 +70,17 @@
   <h3>3. ネットワーク・オンラインサービス</h3>
   <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。</p>
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。本アプリが開発者に情報を送ることはありません。</p>
+  <p>≡ メニューの［ヘルプ］→「G-Works のサイト（シリーズのアプリの一覧）」を選んだ場合に限り、開発者の製品紹介サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザで開きます。「Duebell シリーズのアプリ」から姉妹アプリを選んだ場合に限り、その Microsoft Store のページ（Microsoft Store アプリ、開けないときは <code>https://apps.microsoft.com/</code> のページ）を開きます。Store のページを開く URL には、本アプリから開いたことを示す目印 <code>cid=duebellitapp</code> が付きます。この目印は Microsoft がストアの集客元の集計に使うもので、利用者を識別する情報を含みません。これらの項目は起動時に自動で開くことはなく、本アプリが台帳の内容や設定を送ることもありません。開いた後のページは、それぞれのサイト・Microsoft Store のポリシーに従います。</p>
+
+  <h3>3b. AI 連携（MCP）</h3>
+  <p>本アプリには、AI アシスタント（Claude Desktop など）から台帳を読むための補助プログラム（duebell-it-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。</p>
+  <p>このプログラムは、本アプリのデータベース（利用者が引数で指定したもの、または本アプリが最後に開いたもの）を<strong>読み取り専用で</strong>開き、AI アシスタントの問い合わせに応じて、機器の一覧と詳細・貸与の履歴・期限と OS のサポート終了・要対応・ライセンスの過不足・収集した保護の状態とインストール済みのソフト・入れ替え計画・処分とデータ消去の記録を、同じパソコンの中でその AI アシスタントに返します（台帳を書き換えることはなく、編集のロックも取りません）。利用者が AI アシスタントを通じて頼んだときだけ、印刷用 HTML を本アプリの書き出しのフォルダ（<code>ドキュメント\DuebellIT</code> の下）に書き出します（同じ名前のファイルは上書きしません）。そのため、AI アシスタントへ返す結果には、管理番号・機器の名称・シリアル番号・ホスト名・設置場所・部署・使用者の氏名と社員番号・インストール済みのソフト・費用が含まれることがあります。ライセンスキー・パスワード・回復キーはデータベースに無いため、返すことはありません。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。AI アシスタントに何を渡すかは、利用者（会社）の判断によります。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
 
   <h3>5. 書き出し機能について</h3>
-  <p>CSV・印刷用 HTML への書き出しは、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ）です。本アプリが外部へ送信することはありません。</p>
+  <p>CSV・印刷用 HTML への書き出しは、利用者が明示的に操作したとき（AI 連携では、利用者が AI アシスタントを通じて頼んだとき）にのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ）です。本アプリが外部へ送信することはありません。</p>
 
   <h3>6. データの保存期間と削除</h3>
   <p>データは、利用者が削除するまで保存されます。本アプリをアンインストールしても、業務データを失わないようデータベースとバックアップ（「ドキュメント」の <code>DuebellIT</code> フォルダ）は残ります。設定ファイルはアンインストール時に削除されます。完全に消去するには、「ドキュメント」の <code>DuebellIT</code> フォルダ（および利用者が指定した保存場所）を削除してください。</p>
@@ -114,8 +119,8 @@
         <li>Automatic and manual backups (a <code>backup</code> folder next to the database)</li>
       </ul>
     </li>
-    <li>To open the App the way you left it, the following settings are stored in the App's settings file (<code>duebell_equip.ini</code>; in the Microsoft Store version, in the App's own storage): the version of the disclaimer you agreed to, the database location, the display language, column widths and the second backup folder.</li>
-    <li>The <b>PC collection script</b>, which you run on each PC, reads that PC's host name, maker, model, serial number, OS, CPU, memory, storage, MAC addresses, connected monitors and the signed-in user name, and writes them as a CSV file into a folder you choose. It sends nothing, installs nothing and schedules nothing. The App reads those files when you import them.</li>
+    <li>To open the App the way you left it, the following settings are stored in the App's settings file (<code>duebell_assets.ini</code>; in the Microsoft Store version, in the App's own storage): the version of the disclaimer you agreed to, the database location, the display language, column widths and the second backup folder.</li>
+    <li>The <b>PC collection script</b>, which you run on each PC, reads that PC's host name, maker, model, serial number, OS, CPU, memory, storage, MAC addresses, connected monitors and the signed-in user name, and the BitLocker state of the system drive (the state only; no recovery key is read), the antivirus name and state, the date of the newest update and the name, version and publisher of the installed programs (which you can choose not to collect), and writes them as a CSV file into a folder you choose. It sends nothing, installs nothing and schedules nothing. The App reads those files when you import them and keeps the protection state and the program list in the database as a record of the collection for each device.</li>
     <li>When the database is in a shared folder, a lock file records the editing PC's name, the Windows user name and the time, to prevent simultaneous editing. It is used only to show other users of the same folder who is editing.</li>
     <li>These files never leave your device, and the developer cannot access them.</li>
     <li>Names and employee numbers of people, and collected sign-in names, are personal data of your employees that you handle as the employer. You are responsible for managing them (who can access them, where and how long they are kept).</li>
@@ -127,12 +132,17 @@
   <h3>3. Network and online services</h3>
   <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts.</p>
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies to that. The App itself never sends information to the developer.</p>
+  <p>Only when you choose Help → "G-Works website (all our apps)" in the ≡ menu, the App opens the developer's product site (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Only when you choose a sister app under "Duebell series apps", the App opens its Microsoft Store page (in the Microsoft Store app, or at <code>https://apps.microsoft.com/</code> if the Store app cannot open). The Store link carries the tag <code>cid=duebellitapp</code> showing that it was opened from this App; Microsoft uses it to count where Store visits come from, and it contains nothing that identifies you. These items never open automatically at startup, and the App sends none of your ledger or settings. Pages opened this way are governed by the policies of that site or Microsoft Store.</p>
+
+  <h3>3b. AI connection (MCP)</h3>
+  <p>The App includes a helper program (duebell-it-mcp.exe) that lets AI assistants such as Claude Desktop read the ledger. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself does not connect to the internet and sends nothing to anyone, G-Works included.</p>
+  <p>The helper opens the App's database (the one given in its arguments, or the one the App opened last) <strong>read-only</strong> and, when the AI assistant asks, returns the devices and their details, lending history, due dates and end of OS support, items needing attention, licence balance, collected protection state and installed programs, the replacement plan and the disposal and data wipe records to that assistant on the same PC (it never changes the ledger and never takes the edit lock). Only when you ask through the AI assistant, it writes printable HTML into the App's export folder (under <code>Documents\DuebellIT</code>; an existing file is never overwritten). The results returned to the AI assistant may therefore include asset numbers, device names, serial numbers, host names, locations, departments, the names and employee numbers of people, installed programs and costs. Licence keys, passwords and recovery keys are not in the database, so they are never returned. <strong>The AI assistant may send your conversation and the results it receives to its provider's servers (Anthropic for Claude), where they are handled under that provider's terms.</strong> G-Works receives none of it. What to give an AI assistant is your (your company's) decision.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
 
   <h3>5. Export features</h3>
-  <p>Export to CSV and printable HTML runs only when you ask for it, and writes to the location you choose (printable HTML goes to the temporary folder). The App never transmits anything.</p>
+  <p>Export to CSV and printable HTML runs only when you ask for it (through the AI assistant, for the AI connection), and writes to the location you choose (printable HTML goes to the temporary folder). The App never transmits anything.</p>
 
   <h3>6. Retention and deletion</h3>
   <p>Data is kept until you delete it. Uninstalling the App leaves the database and backups (the <code>DuebellIT</code> folder in Documents) in place so that business data is not lost; the settings file is removed with the App. To remove everything, delete the <code>DuebellIT</code> folder in Documents (and any other location you chose for the database).</p>
